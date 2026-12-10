@@ -50,3 +50,7 @@ Run this only if the Blade templates change:
 ```sh
 ./static-archive/render.sh    # needs php + composer; writes site/index.html and site/fr/index.html
 ```
+
+## Discoverability
+
+`robots.txt` welcomes all crawlers (`Content-Signal: search=yes, ai-input=yes`) and points to `sitemap.xml`. `llms.txt` is a Markdown summary for AI agents. `index.html` also carries a canonical URL, Open Graph tags and JSON-LD structured data. All of this is added by `seo_patch.py`.

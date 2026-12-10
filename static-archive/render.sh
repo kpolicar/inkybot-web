@@ -56,3 +56,4 @@ curl -sf "http://127.0.0.1:$port/fr" -o fr.html
 mkdir -p "$here/site/fr"
 python3 "$here/inky_archive.py" en.html "$here/site/index.html" en "http://127.0.0.1:$port"
 python3 "$here/inky_archive.py" fr.html "$here/site/fr/index.html" fr "http://127.0.0.1:$port"
+python3 "$here/seo_patch.py" "$here/site" inkybot

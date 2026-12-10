@@ -1,0 +1,20 @@
+# Inkybot
+
+> Inkybot was a Windows bot that automated rune "maging" (re-rolling item stats) in the MMORPG Dofus. It ran from 2020 to 2026 and was discontinued; this is an archived copy of its homepage (formerly inkybot.me), in English and French. Downloads, accounts and subscriptions are no longer available.
+
+Inkybot read the game window with OCR and simulated mouse and keyboard input, without touching the game client's memory or network traffic. Players configured the stats they wanted on an item and Inkybot applied runes until it reached them, with statistics, notifications and custom maging scripts.
+
+## Pages
+
+- [Home (English)](https://inkybot.kpolicar.com/)
+- [Home (French)](https://inkybot.kpolicar.com/fr/)
+
+## Source
+
+- [Source code on GitHub](https://github.com/kpolicar/inkybot): the Windows client
+- [Website and backend on GitHub](https://github.com/kpolicar/inkybot-web)
+
+## Related
+
+- [OryxBot](https://oryxbot.kpolicar.com/): Albion Online bot by the same author
+- [RailRip](https://railrip.kpolicar.com/): anticheat-bypass-as-a-service by the same author
